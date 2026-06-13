@@ -112,10 +112,3 @@ We welcome contributions! Areas of active development include:
 - [ ] Integrating Token Merging (ToMe) for the Vision Encoder.
 - [ ] Adding speculative decoding support for CPU.
 
----
-
-## 📜 License
-
-This project is released under the **MIT License**. See the `LICENSE` file for details. 
-
-*Buil for the open-source AI community.*
